@@ -1,0 +1,30 @@
+body {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.calendar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.day-column {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  width: 120px;
+}
+
+.day-name {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+

@@ -1,0 +1,11 @@
+#queso{
+    margin: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: solid rgb(177, 0, 177) 2px;
+}
+#im{
+    width: 300px;
+    height: 350px;
+    border: solid rgb(0, 0, 0) 4px;
+}

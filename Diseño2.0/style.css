@@ -1,0 +1,27 @@
+#Yo{
+    width: 358px;
+    height: 380px;
+    border: solid rgb(69, 0, 134) 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    
+}
+
+#fondo{
+    background-color: rgba(108, 22, 189, 0.836);
+}
+
+#titulo{
+    background-color: rgb(167, 74, 255);
+    border: solid black 8px;
+    text-align: center;
+    color: white;
+}
+#texto{
+    border: solid black 8px;
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+}

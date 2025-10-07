@@ -1,0 +1,17 @@
+#cabeza{
+    color: rgb(255, 0, 0);
+    text-align: center;
+
+}
+#nombre{
+    padding-top: 30px;
+    font-size: 50px;
+}
+.usua{
+    background-color: white;
+    border: solid red 2px;
+    text-align: center;
+}
+#centrar{
+    text-align: center;
+}

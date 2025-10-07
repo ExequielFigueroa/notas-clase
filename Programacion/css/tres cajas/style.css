@@ -1,0 +1,23 @@
+#padre{
+    display: flex;
+    justify-content:space-around;
+}
+
+.hijo{
+    width: 180px;
+    height: 180px;
+    border: solid black 5px;
+    font-size: 20px;
+}
+
+#cajaUno{
+    background-color: aqua;
+}
+
+#cajaDos{
+    background-color: violet;
+}
+
+#cajaTres{
+    background-color: blue;
+}

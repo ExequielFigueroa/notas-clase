@@ -1,0 +1,13 @@
+#bar{
+    display: flex;
+    flex-direction: row;
+}
+
+#imagen{
+    width: 100px;
+    height: 100px;
+}
+
+.link{
+    padding-left: 50px;
+}

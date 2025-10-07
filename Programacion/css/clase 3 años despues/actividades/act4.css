@@ -1,0 +1,23 @@
+#padre{
+    display:flex;
+}
+
+#caja1{
+    order: 1;
+}
+
+#caja2{
+    order: 0;
+}
+
+#caja3{
+    order: 0;
+}
+
+#caja4{
+    order: 0;
+}
+
+#caja5{
+    order: 0;
+}

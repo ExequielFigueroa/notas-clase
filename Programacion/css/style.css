@@ -1,0 +1,18 @@
+#logo {
+    background-color: rgb(75, 72, 72);
+    text-align: center;
+}
+
+.texto{
+    background-color: gray;
+    color: rgba(43, 43, 240, 0.664);
+    font-size: 40px;
+
+}
+
+#pie{
+    background-color: rgba(52, 52, 241, 0.877);
+    font-size: 40px;
+    text-align: center;
+    font-size: 50px;
+}

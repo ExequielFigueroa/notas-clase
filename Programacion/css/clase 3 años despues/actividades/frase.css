@@ -1,0 +1,8 @@
+#padre{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.hijo{
+    border: solid orangered 5px;
+}

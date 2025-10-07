@@ -1,0 +1,107 @@
+#cabeza{
+    color: rgb(255, 0, 0);
+    text-align: center;
+
+}
+#logo{
+    width: 200px ;
+    height: 200px;
+    text-align: start;
+}
+#fondo{
+    height: 700px ;
+    width: 1280px;
+}
+#padre{
+    width: 1240px;
+    height: 500px;
+    display:flex;
+    text-align: center;
+}
+.hijo{
+    background-color: rgb(0, 0, 0);
+    border: solid black 2px;
+    width: 220px;
+    height: 450px;
+    margin-left: 10px;
+    margin-right: 20px;
+    border-radius: 24px;
+    color: red;
+}
+.portadas{
+    height: 350px;
+    width: 220px;
+    border-radius: 20px;
+}
+.hijo:hover {
+    transform: scale(1.05);
+    border-color: rgb(0, 0, 0);
+    background-color: rgb(78, 77, 82);
+    color: white;
+}
+h1 {
+  margin-bottom: 20px;
+  color: red;
+  text-align: center;
+}
+
+.calendar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-right: 20px;
+}
+
+.day-column {
+  background-color: rgb(0, 0, 0);
+  border-radius: 8px;
+  padding: 10px;
+  width: 120px;
+  border: solid rgb(71, 70, 77) 4px;
+  margin-right: 20px;
+  color: red;
+  padding-bottom: 20px;
+}
+
+.day-name {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.hijo2{
+    background-color: rgb(69, 73, 73);
+    border: solid black 2px;
+    width: 200px;
+    height: 380px;
+    margin-left: 10px;
+    margin-right: 20px;
+    border-radius: 24px;
+    color: red;
+}
+.comida{
+    width: 180px;
+    height: 200px;
+    display:flex;
+    text-align: center;
+    border-radius: 24px;
+}
+.hijo2:hover {
+    transform: scale(1.12);
+    border-color: rgb(0, 0, 0);
+    background-color: rgb(78, 77, 82);
+    color: white;
+}
+.entradass{
+     width: 120px;
+     justify-content: center;
+     display: flex;
+     flex-wrap: wrap;
+}
+.entradas{
+  color: red;
+  background-color: black; 
+}
+.columna2{
+    color: red;
+    background-color: black;
+    border: solid 4px rgb(71, 63, 63)
+}

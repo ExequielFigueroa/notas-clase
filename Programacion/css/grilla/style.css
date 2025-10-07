@@ -1,0 +1,113 @@
+/* Hecho por mi
+#titulo{
+    text-align: center;
+    border: solid 5px rgb(245, 0, 192);
+    background-color: white;
+    color: blue;
+    font-family:cursive
+    
+}
+
+#padre{
+    border: solid blueviolet 10px;
+    margin-top: 40px;
+    width: 1280px;
+    height: 485px;
+    background-color: white;
+}
+
+.hijo{
+    color: blue;
+    margin-left: 110px;
+    display: inline-block;
+    border: solid black 6px;
+    box-sizing: border-box;
+    text-align: center;
+    width: 200px;
+    background-color: white;
+    margin-top: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 50px;
+}
+
+#fondo{
+    background-color: aquamarine;
+}
+.imga{
+    margin-top: 30px;
+    width: 165px;
+    height: 300px;
+}
+.hijo:hover{
+    zoom: 103%;
+    border-color: rgb(110, 5, 75);
+    background-color: rgb(212, 48, 158);
+    
+
+}
+*/
+
+
+/* Mejora de Chat gpt */
+#titulo {
+    text-align: center;
+    border: 5px solid rgb(245, 0, 192);
+    background-color: white;
+    color: blue;
+    font-family: cursive;
+    padding: 10px; /* Mejora la legibilidad del texto */
+    border-radius: 10px; /* Suaviza el borde */
+}
+
+/* Contenedor principal */
+#padre {
+    border: 10px solid blueviolet;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1280px;
+    height: 500px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap; /* Permite que los hijos se ajusten */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: flex-start; /* Alinea verticalmente */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Estilo general del fondo */
+#fondo {
+    background-color: aquamarine;
+}
+
+/* Elementos hijos */
+.hijo {
+    color: blue;
+    margin: 15px;
+    display: inline-block;
+    border: 6px solid black;
+    text-align: center;
+    width: 200px;
+    background-color: white;
+    font-family: 'Cambria', Georgia, serif;
+    border-radius: 25px;
+    padding: 10px;
+    transition: all 0.3s ease; /* Mejora el efecto hover */
+    margin-bottom: 30px;
+}
+
+/* Imagen dentro de .hijo */
+.imga {
+    margin-top: 15px;
+    width: 165px;
+    height: 260px;
+    border-radius: 15px;
+}
+
+/* Hover en .hijo */
+.hijo:hover {
+    transform: scale(1.03);
+    border-color: rgb(110, 5, 75);
+    background-color: rgb(212, 48, 158);
+    color: white; /* Mejor contraste */
+}
